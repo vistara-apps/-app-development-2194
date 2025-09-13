@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-bg: hsl(210, 36%, 96%);
+    --color-accent: hsl(35, 94%, 50%);
+    --color-primary: hsl(206, 94%, 50%);
+    --color-surface: hsl(0, 0%, 100%);
+    --color-negative: hsl(7, 99%, 54%);
+    --color-positive: hsl(134, 46%, 51%);
+  }
+  
+  body {
+    font-family: system-ui, -apple-system, sans-serif;
+    background-color: var(--color-bg);
+  }
+}
+
+@layer components {
+  .glass-effect {
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+  }
+}
